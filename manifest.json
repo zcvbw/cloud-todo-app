@@ -1,0 +1,17 @@
+{
+  "name": "雲端同步待辦清單",
+  "short_name": "雲端待辦",
+  "description": "電腦與手機即時同步的個人待辦清單",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f3f5f9",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
